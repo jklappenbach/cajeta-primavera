@@ -24,12 +24,12 @@
         // component, the endpoint overrides and FakeCloudflareServer.
         "dependencies": {
             "dev.cajeta.primavera":        "0.6.1",
-            "dev.cajeta.http":             "0.9.1",
-            "dev.cajeta.cloud":            "0.6.0",
-            "dev.cajeta.cloud.s3":         "0.1.1",
-            "dev.cajeta.cloud.cloudflare": "0.2.0",
-            "dev.cajeta.crypto":           "0.2.0",
-            "dev.cajeta.codec":            "0.9.1"
+            "dev.cajeta.http":             "0.9.2",
+            "dev.cajeta.cloud":            "0.6.1",
+            "dev.cajeta.cloud.s3":         "0.1.2",
+            "dev.cajeta.cloud.cloudflare": "0.2.1",
+            "dev.cajeta.crypto":           "0.2.1",
+            "dev.cajeta.codec":            "0.9.2"
         },
         "dev-dependencies": {},
         "repositories": [

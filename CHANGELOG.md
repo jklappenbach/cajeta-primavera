@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2 (2026-11-28)
+
+Republished on cajeta v0.55.0, with its dev.cajeta dependencies at their v0.55.0 cuts. No API changes.
+
 ## 0.6.1
 
 A handler that captures its own state is now kept for the server's life. The

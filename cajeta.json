@@ -15,7 +15,7 @@
 
     "details": {
         "name":               "dev.cajeta.primavera",
-        "version":            "0.6.1",
+        "version":            "0.6.2",
         "description":        "primavera — enterprise framework for Cajeta (components, web, request/session scope)",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -49,11 +49,11 @@
         // selftest that imports it compiles as part of src/main (no separate
         // test source root yet). Move it back when either lands.
         "dependencies": {
-            "dev.cajeta.logging": "0.8.6",
-            "dev.cajeta.http":    "0.9.1",
-            "dev.cajeta.cloud":   "0.4.0",
-            "dev.cajeta.crypto":  "0.1.0",
-            "dev.cajeta.unit":    "0.3.6"
+            "dev.cajeta.logging": "0.8.7",
+            "dev.cajeta.http":    "0.9.2",
+            "dev.cajeta.cloud":   "0.6.1",
+            "dev.cajeta.crypto":  "0.2.1",
+            "dev.cajeta.unit":    "0.3.7"
         },
 
         "dev-dependencies": {},
